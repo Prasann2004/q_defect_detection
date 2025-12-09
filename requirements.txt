@@ -1,0 +1,8 @@
+streamlit
+opencv-python
+numpy
+tensorflow
+pennylane
+pennylane-lightning
+pillow
+pandas
